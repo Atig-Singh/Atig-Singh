@@ -42,7 +42,7 @@
 {
   "handle": "Atig-Singh",
   "role": ["Full-Stack Developer", "Cybersecurity Enthusiast"],
-  "org": "Tech Society, Vidyamandira",
+  "org": "Tech-Society RKMVM, Vidyamandira-FaceOff",
   "status": "actively_building",
   "current_ops": [
     "🌐  Social media & image/video extraction pipeline",
